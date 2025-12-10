@@ -1,0 +1,6 @@
+@SAT_TestTaking_HostAddress = http://localhost:5050
+
+GET {{SAT_TestTaking_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
